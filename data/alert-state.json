@@ -1,17 +1,5 @@
 {
   "watchlist": {
-    "w.cmine.k2lx132x9x47": {
-      "type": "worker_anomaly",
-      "baselineHR": 209200000000000,
-      "currentHR": 0,
-      "worker": "k2lx132x9x47",
-      "provider": "Minto",
-      "groupId": "R3",
-      "account": "cmine",
-      "accountName": "Cyberian Mine",
-      "anomalyType": "volatile",
-      "detectedAt": "2026-11-14T19:01:01.053Z"
-    },
     "w.cmine.k2lx132x11x33": {
       "type": "worker_anomaly",
       "baselineHR": 277300000000000,
@@ -1983,7 +1971,7 @@
     "w.cmine.omxdefault": {
       "type": "worker_anomaly",
       "baselineHR": 25618300000000000,
-      "currentHR": 15122086748792932,
+      "currentHR": 13981174843192406,
       "worker": "omxdefault",
       "provider": "Open Mine",
       "groupId": "OM",
@@ -2067,7 +2055,7 @@
   "cmine.OM": "2026-07-28T20:01:03.765Z",
   "w.cmine.r20915": "2026-07-30T15:01:09.000Z",
   "w.cmine.aa14": "2026-10-17T13:01:06.131Z",
-  "w.cmine.omxdefault": "2026-11-28T10:01:06.216Z",
+  "w.cmine.omxdefault": "2026-11-28T19:01:06.111Z",
   "cmine.F1": "2026-07-24T01:00:59.134Z",
   "w.cmine.18x0x238": "2026-09-01T20:01:14.158Z",
   "w.cmine.18x0x199": "2026-09-01T20:01:14.158Z",

@@ -1,26 +1,12 @@
 {
-  "last_updated": "2026-11-30T00:01:02.074Z",
+  "last_updated": "2026-11-30T01:01:04.502Z",
   "offline": {
-    "cmine.18x0x168": {
+    "cmine.openfallback": {
       "account": "cmine",
       "account_name": "Cyberian Mine",
-      "name": "18x0x168",
-      "group_id": "F1",
-      "provider": "Terahash"
-    },
-    "cmine.18x0x30": {
-      "account": "cmine",
-      "account_name": "Cyberian Mine",
-      "name": "18x0x30",
-      "group_id": "F1",
-      "provider": "Terahash"
-    },
-    "cmine.18x1x68": {
-      "account": "cmine",
-      "account_name": "Cyberian Mine",
-      "name": "18x1x68",
-      "group_id": "F1",
-      "provider": "Terahash"
+      "name": "openfallback",
+      "group_id": "OM",
+      "provider": "Open Mine"
     },
     "cmine.ynahfkabdajbh02": {
       "account": "cmine",
@@ -2181,6 +2167,36 @@
       "dead": true,
       "category": "dead_recent",
       "last_share": "2026-11-26T00:01:12.087Z"
+    },
+    "cmine.18x0x30": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "name": "18x0x30",
+      "group_id": "F1",
+      "provider": "Terahash",
+      "dead": true,
+      "category": "offline",
+      "last_share": "2026-11-30T00:01:02.074Z"
+    },
+    "cmine.18x1x68": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "name": "18x1x68",
+      "group_id": "F1",
+      "provider": "Terahash",
+      "dead": true,
+      "category": "offline",
+      "last_share": "2026-11-30T00:01:02.074Z"
+    },
+    "cmine.18x0x168": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "name": "18x0x168",
+      "group_id": "F1",
+      "provider": "Terahash",
+      "dead": true,
+      "category": "offline",
+      "last_share": "2026-11-30T00:01:02.074Z"
     },
     "everminer.023313547937": {
       "account": "everminer",

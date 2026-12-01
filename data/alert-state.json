@@ -1,17 +1,5 @@
 {
   "watchlist": {
-    "w.cmine.k2lx131x1x30": {
-      "type": "worker_anomaly",
-      "baselineHR": 202000000000000,
-      "currentHR": 0,
-      "worker": "k2lx131x1x30",
-      "provider": "Minto",
-      "groupId": "R3",
-      "account": "cmine",
-      "accountName": "Cyberian Mine",
-      "anomalyType": "volatile",
-      "detectedAt": "2026-11-17T14:01:04.781Z"
-    },
     "w.cmine.k2lx131x4x39": {
       "type": "worker_anomaly",
       "baselineHR": 197100000000000,

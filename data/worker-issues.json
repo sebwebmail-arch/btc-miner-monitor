@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T01:01:12.160Z",
+  "last_updated": "2026-12-16T02:01:04.296Z",
   "issues": {
     "cmine.omxdefault": {
       "account": "cmine",
@@ -8,10 +8,10 @@
       "group_id": "OM",
       "provider": "Open Mine",
       "type": "level_drop",
-      "current_avg_ths": 6650.9,
-      "baseline_avg_ths": 15558.9,
-      "drop_pct": 57,
-      "cv_pct": 43,
+      "current_avg_ths": 8236.4,
+      "baseline_avg_ths": 15281.5,
+      "drop_pct": 46,
+      "cv_pct": 41,
       "zero_rate_pct": 0
     },
     "cmine.openfallback": {
@@ -21,10 +21,10 @@
       "group_id": "OM",
       "provider": "Open Mine",
       "type": "level_drop",
-      "current_avg_ths": 33.2,
+      "current_avg_ths": 30.7,
       "baseline_avg_ths": 137.9,
-      "drop_pct": 76,
-      "cv_pct": 63,
+      "drop_pct": 78,
+      "cv_pct": 75,
       "zero_rate_pct": 17
     }
   }

@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T03:01:07.965Z",
+  "last_updated": "2026-12-17T04:01:22.855Z",
   "issues": {
     "everminer.k2lx131x5x50": {
       "account": "everminer",
@@ -7,12 +7,12 @@
       "worker": "k2lx131x5x50",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 133.3,
-      "baseline_avg_ths": 270.5,
-      "drop_pct": 51,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 89.4,
+      "baseline_avg_ths": 270.7,
+      "drop_pct": 67,
+      "cv_pct": 137,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x36": {
       "account": "everminer",
@@ -21,10 +21,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 138.9,
-      "baseline_avg_ths": 276.1,
-      "drop_pct": 50,
-      "cv_pct": 97,
+      "current_avg_ths": 99.3,
+      "baseline_avg_ths": 275.4,
+      "drop_pct": 64,
+      "cv_pct": 130,
       "zero_rate_pct": 33
     },
     "everminer.k2lx131x5x42": {
@@ -33,12 +33,12 @@
       "worker": "k2lx131x5x42",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 136,
-      "baseline_avg_ths": 271,
-      "drop_pct": 50,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 94.8,
+      "baseline_avg_ths": 271.2,
+      "drop_pct": 65,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x44": {
       "account": "everminer",
@@ -46,12 +46,12 @@
       "worker": "k2lx131x5x44",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 145,
-      "baseline_avg_ths": 272.3,
-      "drop_pct": 47,
-      "cv_pct": 99,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 104.9,
+      "baseline_avg_ths": 271.2,
+      "drop_pct": 61,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x35": {
       "account": "everminer",
@@ -59,12 +59,12 @@
       "worker": "k2lx131x5x35",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 141.5,
-      "baseline_avg_ths": 274.5,
-      "drop_pct": 48,
-      "cv_pct": 99,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 99.2,
+      "baseline_avg_ths": 272.8,
+      "drop_pct": 64,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x39": {
       "account": "everminer",
@@ -72,12 +72,12 @@
       "worker": "k2lx131x5x39",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 129.9,
-      "baseline_avg_ths": 269.1,
-      "drop_pct": 52,
-      "cv_pct": 95,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 90.8,
+      "baseline_avg_ths": 268.1,
+      "drop_pct": 66,
+      "cv_pct": 131,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x41": {
       "account": "everminer",
@@ -85,12 +85,12 @@
       "worker": "k2lx131x5x41",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 145.4,
-      "baseline_avg_ths": 274,
-      "drop_pct": 47,
-      "cv_pct": 99,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 104.1,
+      "baseline_avg_ths": 272.5,
+      "drop_pct": 62,
+      "cv_pct": 139,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x34": {
       "account": "everminer",
@@ -98,12 +98,12 @@
       "worker": "k2lx131x5x34",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 143.4,
-      "baseline_avg_ths": 277.4,
-      "drop_pct": 48,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 95.9,
+      "baseline_avg_ths": 277.5,
+      "drop_pct": 65,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x40": {
       "account": "everminer",
@@ -111,12 +111,12 @@
       "worker": "k2lx131x5x40",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 140.8,
-      "baseline_avg_ths": 267.9,
-      "drop_pct": 47,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 96.8,
+      "baseline_avg_ths": 266.6,
+      "drop_pct": 64,
+      "cv_pct": 137,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x31": {
       "account": "everminer",
@@ -124,12 +124,12 @@
       "worker": "k2lx132x11x31",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 126.1,
-      "baseline_avg_ths": 233.2,
-      "drop_pct": 46,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 85.1,
+      "baseline_avg_ths": 234.1,
+      "drop_pct": 64,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x30": {
       "account": "everminer",
@@ -138,10 +138,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 127.8,
-      "baseline_avg_ths": 242.8,
-      "drop_pct": 47,
-      "cv_pct": 98,
+      "current_avg_ths": 89.6,
+      "baseline_avg_ths": 243.7,
+      "drop_pct": 63,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x32": {
@@ -151,10 +151,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 139.9,
-      "baseline_avg_ths": 276.4,
-      "drop_pct": 49,
-      "cv_pct": 96,
+      "current_avg_ths": 96.8,
+      "baseline_avg_ths": 276.2,
+      "drop_pct": 65,
+      "cv_pct": 130,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x43": {
@@ -163,12 +163,12 @@
       "worker": "k2lx132x12x43",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 142.9,
-      "baseline_avg_ths": 270.7,
-      "drop_pct": 47,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 100.3,
+      "baseline_avg_ths": 269.8,
+      "drop_pct": 63,
+      "cv_pct": 135,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x10x40": {
       "account": "everminer",
@@ -176,12 +176,12 @@
       "worker": "k2lx132x10x40",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 138.5,
-      "baseline_avg_ths": 275.1,
-      "drop_pct": 50,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 90.4,
+      "baseline_avg_ths": 274,
+      "drop_pct": 67,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x10x43": {
       "account": "everminer",
@@ -190,10 +190,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 135.3,
-      "baseline_avg_ths": 276.9,
-      "drop_pct": 51,
-      "cv_pct": 97,
+      "current_avg_ths": 97.6,
+      "baseline_avg_ths": 274.9,
+      "drop_pct": 65,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x10x45": {
@@ -203,10 +203,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 131.4,
-      "baseline_avg_ths": 267.4,
-      "drop_pct": 51,
-      "cv_pct": 95,
+      "current_avg_ths": 88.2,
+      "baseline_avg_ths": 268.8,
+      "drop_pct": 67,
+      "cv_pct": 126,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x29": {
@@ -215,12 +215,12 @@
       "worker": "k2lx132x11x29",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 139.4,
-      "baseline_avg_ths": 270.7,
-      "drop_pct": 48,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 93,
+      "baseline_avg_ths": 272.4,
+      "drop_pct": 66,
+      "cv_pct": 135,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x35": {
       "account": "everminer",
@@ -228,12 +228,12 @@
       "worker": "k2lx132x12x35",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 138.1,
-      "baseline_avg_ths": 274.5,
-      "drop_pct": 50,
-      "cv_pct": 99,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 87.4,
+      "baseline_avg_ths": 274.3,
+      "drop_pct": 68,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x41": {
       "account": "everminer",
@@ -241,12 +241,12 @@
       "worker": "k2lx132x12x41",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 142,
-      "baseline_avg_ths": 279.3,
-      "drop_pct": 49,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 94.8,
+      "baseline_avg_ths": 279,
+      "drop_pct": 66,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x47": {
       "account": "everminer",
@@ -255,10 +255,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 132,
-      "baseline_avg_ths": 273.1,
-      "drop_pct": 52,
-      "cv_pct": 98,
+      "current_avg_ths": 88.4,
+      "baseline_avg_ths": 273.4,
+      "drop_pct": 68,
+      "cv_pct": 136,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x41": {
@@ -268,10 +268,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 132.8,
-      "baseline_avg_ths": 266.1,
-      "drop_pct": 50,
-      "cv_pct": 96,
+      "current_avg_ths": 89.6,
+      "baseline_avg_ths": 267.5,
+      "drop_pct": 67,
+      "cv_pct": 129,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x45": {
@@ -280,12 +280,12 @@
       "worker": "k2lx132x12x45",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 139,
-      "baseline_avg_ths": 276.8,
-      "drop_pct": 50,
-      "cv_pct": 95,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 91.1,
+      "baseline_avg_ths": 276.7,
+      "drop_pct": 67,
+      "cv_pct": 133,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x46": {
       "account": "everminer",
@@ -293,12 +293,12 @@
       "worker": "k2lx132x12x46",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 148.7,
-      "baseline_avg_ths": 275.6,
-      "drop_pct": 46,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 100.2,
+      "baseline_avg_ths": 276.5,
+      "drop_pct": 64,
+      "cv_pct": 137,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x10x44": {
       "account": "everminer",
@@ -306,12 +306,12 @@
       "worker": "k2lx132x10x44",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 140.6,
+      "type": "volatile",
+      "current_avg_ths": 95.9,
       "baseline_avg_ths": 268,
-      "drop_pct": 48,
-      "cv_pct": 99,
-      "zero_rate_pct": 33
+      "drop_pct": 64,
+      "cv_pct": 139,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x36": {
       "account": "everminer",
@@ -319,12 +319,12 @@
       "worker": "k2lx132x12x36",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 142.6,
-      "baseline_avg_ths": 267.5,
-      "drop_pct": 47,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 95.5,
+      "baseline_avg_ths": 268.5,
+      "drop_pct": 64,
+      "cv_pct": 135,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x44": {
       "account": "everminer",
@@ -333,10 +333,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 136.8,
-      "baseline_avg_ths": 274.1,
-      "drop_pct": 50,
-      "cv_pct": 96,
+      "current_avg_ths": 93.9,
+      "baseline_avg_ths": 273.4,
+      "drop_pct": 66,
+      "cv_pct": 133,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x39": {
@@ -345,12 +345,12 @@
       "worker": "k2lx132x12x39",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 129.8,
-      "baseline_avg_ths": 272,
-      "drop_pct": 52,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 88.4,
+      "baseline_avg_ths": 270,
+      "drop_pct": 67,
+      "cv_pct": 137,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x50": {
       "account": "everminer",
@@ -358,12 +358,12 @@
       "worker": "k2lx132x12x50",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 144.3,
-      "baseline_avg_ths": 271.2,
-      "drop_pct": 47,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 99.1,
+      "baseline_avg_ths": 271.4,
+      "drop_pct": 63,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x10x38": {
       "account": "everminer",
@@ -371,12 +371,12 @@
       "worker": "k2lx132x10x38",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 138.6,
-      "baseline_avg_ths": 272.6,
-      "drop_pct": 49,
-      "cv_pct": 95,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 95.8,
+      "baseline_avg_ths": 273.6,
+      "drop_pct": 65,
+      "cv_pct": 134,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x28": {
       "account": "everminer",
@@ -385,10 +385,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 141,
-      "baseline_avg_ths": 271.8,
-      "drop_pct": 48,
-      "cv_pct": 98,
+      "current_avg_ths": 87.5,
+      "baseline_avg_ths": 276.1,
+      "drop_pct": 68,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x34": {
@@ -397,12 +397,12 @@
       "worker": "k2lx132x11x34",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 134.2,
-      "baseline_avg_ths": 273.6,
-      "drop_pct": 51,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 87.3,
+      "baseline_avg_ths": 273.7,
+      "drop_pct": 68,
+      "cv_pct": 133,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x36": {
       "account": "everminer",
@@ -411,10 +411,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 138.9,
-      "baseline_avg_ths": 265.8,
-      "drop_pct": 48,
-      "cv_pct": 98,
+      "current_avg_ths": 93.3,
+      "baseline_avg_ths": 267,
+      "drop_pct": 65,
+      "cv_pct": 135,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x33": {
@@ -423,12 +423,12 @@
       "worker": "k2lx132x12x33",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 142.6,
-      "baseline_avg_ths": 277.3,
-      "drop_pct": 49,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 101.8,
+      "baseline_avg_ths": 276.6,
+      "drop_pct": 63,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x10x33": {
       "account": "everminer",
@@ -437,10 +437,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 135.6,
-      "baseline_avg_ths": 272.4,
-      "drop_pct": 50,
-      "cv_pct": 98,
+      "current_avg_ths": 88.2,
+      "baseline_avg_ths": 274,
+      "drop_pct": 68,
+      "cv_pct": 130,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x44": {
@@ -449,12 +449,12 @@
       "worker": "k2lx132x12x44",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 137.7,
-      "baseline_avg_ths": 273.7,
-      "drop_pct": 50,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 90.2,
+      "baseline_avg_ths": 272,
+      "drop_pct": 67,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x49": {
       "account": "everminer",
@@ -463,10 +463,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 138.4,
-      "baseline_avg_ths": 280,
-      "drop_pct": 51,
-      "cv_pct": 96,
+      "current_avg_ths": 94.9,
+      "baseline_avg_ths": 279.7,
+      "drop_pct": 66,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x35": {
@@ -476,10 +476,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 142.5,
-      "baseline_avg_ths": 271.1,
-      "drop_pct": 47,
-      "cv_pct": 96,
+      "current_avg_ths": 100.1,
+      "baseline_avg_ths": 270.6,
+      "drop_pct": 63,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x39": {
@@ -488,12 +488,12 @@
       "worker": "k2lx132x11x39",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 146.2,
-      "baseline_avg_ths": 272,
-      "drop_pct": 46,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 96.1,
+      "baseline_avg_ths": 273,
+      "drop_pct": 65,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x43": {
       "account": "everminer",
@@ -501,12 +501,12 @@
       "worker": "k2lx132x11x43",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 133.1,
-      "baseline_avg_ths": 275.5,
-      "drop_pct": 52,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 89.8,
+      "baseline_avg_ths": 274.4,
+      "drop_pct": 67,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x10x48": {
       "account": "everminer",
@@ -515,10 +515,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 131.3,
-      "baseline_avg_ths": 262.9,
-      "drop_pct": 50,
-      "cv_pct": 97,
+      "current_avg_ths": 91,
+      "baseline_avg_ths": 263.3,
+      "drop_pct": 65,
+      "cv_pct": 133,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x10x50": {
@@ -527,12 +527,12 @@
       "worker": "k2lx132x10x50",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 141.3,
+      "type": "volatile",
+      "current_avg_ths": 96.9,
       "baseline_avg_ths": 263.6,
-      "drop_pct": 46,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "drop_pct": 63,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x46": {
       "account": "everminer",
@@ -540,12 +540,12 @@
       "worker": "k2lx132x11x46",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 132.8,
-      "baseline_avg_ths": 260.5,
-      "drop_pct": 49,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 88,
+      "baseline_avg_ths": 260.6,
+      "drop_pct": 66,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x42": {
       "account": "everminer",
@@ -553,12 +553,12 @@
       "worker": "k2lx132x12x42",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 148.9,
-      "baseline_avg_ths": 269,
-      "drop_pct": 45,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 104.6,
+      "baseline_avg_ths": 270.3,
+      "drop_pct": 61,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x31": {
       "account": "everminer",
@@ -567,10 +567,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 131,
-      "baseline_avg_ths": 268.8,
-      "drop_pct": 51,
-      "cv_pct": 98,
+      "current_avg_ths": 88.6,
+      "baseline_avg_ths": 268.3,
+      "drop_pct": 67,
+      "cv_pct": 134,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x33": {
@@ -580,10 +580,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 138.3,
-      "baseline_avg_ths": 271.1,
-      "drop_pct": 49,
-      "cv_pct": 95,
+      "current_avg_ths": 89.3,
+      "baseline_avg_ths": 271.8,
+      "drop_pct": 67,
+      "cv_pct": 129,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x45": {
@@ -593,10 +593,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 136.1,
+      "current_avg_ths": 95.5,
       "baseline_avg_ths": 266.6,
-      "drop_pct": 49,
-      "cv_pct": 94,
+      "drop_pct": 64,
+      "cv_pct": 128,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x34": {
@@ -605,12 +605,12 @@
       "worker": "k2lx132x12x34",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 131.8,
-      "baseline_avg_ths": 276.2,
-      "drop_pct": 52,
-      "cv_pct": 93,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 87.5,
+      "baseline_avg_ths": 276.1,
+      "drop_pct": 68,
+      "cv_pct": 131,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x38": {
       "account": "everminer",
@@ -619,10 +619,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 151,
-      "baseline_avg_ths": 280.5,
-      "drop_pct": 46,
-      "cv_pct": 97,
+      "current_avg_ths": 101.2,
+      "baseline_avg_ths": 280.9,
+      "drop_pct": 64,
+      "cv_pct": 131,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x10x37": {
@@ -631,12 +631,12 @@
       "worker": "k2lx132x10x37",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 124.1,
-      "baseline_avg_ths": 271.3,
-      "drop_pct": 54,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 87.1,
+      "baseline_avg_ths": 269,
+      "drop_pct": 68,
+      "cv_pct": 138,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x38": {
       "account": "everminer",
@@ -644,12 +644,12 @@
       "worker": "k2lx132x11x38",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 150.5,
-      "baseline_avg_ths": 271.3,
-      "drop_pct": 45,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 99.6,
+      "baseline_avg_ths": 273.5,
+      "drop_pct": 64,
+      "cv_pct": 135,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x50": {
       "account": "everminer",
@@ -657,12 +657,12 @@
       "worker": "k2lx132x11x50",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 148,
-      "baseline_avg_ths": 264.7,
-      "drop_pct": 44,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 98.9,
+      "baseline_avg_ths": 266.3,
+      "drop_pct": 63,
+      "cv_pct": 135,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x48": {
       "account": "everminer",
@@ -670,12 +670,12 @@
       "worker": "k2lx132x12x48",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 130,
-      "baseline_avg_ths": 274.2,
-      "drop_pct": 53,
-      "cv_pct": 96,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 86.9,
+      "baseline_avg_ths": 273.8,
+      "drop_pct": 68,
+      "cv_pct": 135,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x32": {
       "account": "everminer",
@@ -683,12 +683,12 @@
       "worker": "k2lx132x11x32",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 143.9,
-      "baseline_avg_ths": 278.1,
-      "drop_pct": 48,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 96.6,
+      "baseline_avg_ths": 279.7,
+      "drop_pct": 65,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x40": {
       "account": "everminer",
@@ -696,12 +696,12 @@
       "worker": "k2lx132x11x40",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 131.3,
-      "baseline_avg_ths": 277.5,
-      "drop_pct": 53,
-      "cv_pct": 99,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 91.5,
+      "baseline_avg_ths": 276.8,
+      "drop_pct": 67,
+      "cv_pct": 139,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x12x40": {
       "account": "everminer",
@@ -709,12 +709,12 @@
       "worker": "k2lx132x12x40",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 156.1,
-      "baseline_avg_ths": 272.1,
-      "drop_pct": 43,
-      "cv_pct": 97,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 104.6,
+      "baseline_avg_ths": 274.5,
+      "drop_pct": 62,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx132x11x42": {
       "account": "everminer",
@@ -723,10 +723,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 132,
-      "baseline_avg_ths": 280.2,
-      "drop_pct": 53,
-      "cv_pct": 98,
+      "current_avg_ths": 94.1,
+      "baseline_avg_ths": 278,
+      "drop_pct": 66,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x12x37": {
@@ -735,12 +735,12 @@
       "worker": "k2lx132x12x37",
       "group_id": "R3",
       "provider": "Minto",
-      "type": "level_drop",
-      "current_avg_ths": 134.8,
-      "baseline_avg_ths": 267.9,
-      "drop_pct": 50,
-      "cv_pct": 98,
-      "zero_rate_pct": 33
+      "type": "volatile",
+      "current_avg_ths": 84.2,
+      "baseline_avg_ths": 268.8,
+      "drop_pct": 69,
+      "cv_pct": 136,
+      "zero_rate_pct": 50
     },
     "everminer.k2lx131x5x31": {
       "account": "everminer",
@@ -749,10 +749,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 135,
-      "baseline_avg_ths": 270.4,
-      "drop_pct": 50,
-      "cv_pct": 98,
+      "current_avg_ths": 86.7,
+      "baseline_avg_ths": 271.2,
+      "drop_pct": 68,
+      "cv_pct": 132,
       "zero_rate_pct": 33
     },
     "everminer.k2lx132x11x47": {
@@ -762,10 +762,10 @@
       "group_id": "R3",
       "provider": "Minto",
       "type": "level_drop",
-      "current_avg_ths": 135.5,
-      "baseline_avg_ths": 279.6,
-      "drop_pct": 52,
-      "cv_pct": 94,
+      "current_avg_ths": 93.3,
+      "baseline_avg_ths": 278.8,
+      "drop_pct": 67,
+      "cv_pct": 130,
       "zero_rate_pct": 33
     }
   }

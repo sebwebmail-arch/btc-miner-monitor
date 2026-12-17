@@ -1,29 +1,6 @@
 {
-  "last_updated": "2026-12-16T05:01:04.704Z",
+  "last_updated": "2026-12-17T05:01:20.510Z",
   "snapshots": [
-    {
-      "ts": "2026-11-12T05:01:03.606Z",
-      "by_account": {
-        "cmine": {
-          "name": "Cyberian Mine",
-          "total": 1,
-          "online": 1,
-          "offline": 0,
-          "dead": 0
-        },
-        "everminer": {
-          "name": "Everminer",
-          "total": 1,
-          "online": 1,
-          "offline": 0,
-          "dead": 0
-        }
-      },
-      "offline": 0,
-      "dead_recent": 0,
-      "dead_mid": 0,
-      "dead_old": 0
-    },
     {
       "ts": "2026-11-13T05:01:04.144Z",
       "by_account": {
@@ -805,19 +782,31 @@
       "dead_recent": 0,
       "dead_mid": 0,
       "dead_old": 0
+    },
+    {
+      "ts": "2026-12-17T05:01:20.510Z",
+      "by_account": {
+        "cmine": {
+          "name": "Cyberian Mine",
+          "total": 3,
+          "online": 3,
+          "offline": 0,
+          "dead": 0
+        },
+        "everminer": {
+          "name": "Everminer",
+          "total": 60,
+          "online": 60,
+          "offline": 0,
+          "dead": 0
+        }
+      },
+      "offline": 0,
+      "dead_recent": 0,
+      "dead_mid": 0,
+      "dead_old": 0
     }
   ],
   "workers": {},
-  "current_issues": {
-    "everminer.k2lx": {
-      "account": "everminer",
-      "account_name": "Everminer",
-      "name": "k2lx",
-      "group_id": "R3",
-      "provider": "Minto",
-      "host": "91.98.76.17",
-      "last_share": "2026-12-15T14:25:32.000Z",
-      "category": "offline"
-    }
-  }
+  "current_issues": {}
 }

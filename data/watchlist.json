@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T08:01:12.099Z",
+  "last_updated": "2026-12-18T09:01:12.390Z",
   "entries": [
     {
       "key": "w.cmine.omxdefault",
@@ -11,9 +11,24 @@
       "worker": "omxdefault",
       "anomaly_type": "level_drop",
       "baseline_hr": 20357600000000000,
-      "current_hr": 3653564744577697.5,
-      "drop_pct": 82,
+      "current_hr": 12404914973612732,
+      "drop_pct": 39,
       "detected_at": "2026-12-18T08:01:12.099Z",
+      "duration_h": 1
+    },
+    {
+      "key": "w.everminer.k2lx132x11x29",
+      "type": "worker_anomaly",
+      "provider": "Minto",
+      "group_id": "R3",
+      "account": "everminer",
+      "account_name": "Everminer",
+      "worker": "k2lx132x11x29",
+      "anomaly_type": "volatile",
+      "baseline_hr": 265399999999999.97,
+      "current_hr": 0,
+      "drop_pct": 100,
+      "detected_at": "2026-12-18T09:01:12.390Z",
       "duration_h": 0
     }
   ]

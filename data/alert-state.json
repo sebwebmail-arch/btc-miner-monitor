@@ -3,7 +3,7 @@
     "w.cmine.omxdefault": {
       "type": "worker_anomaly",
       "baselineHR": 20357600000000000,
-      "currentHR": 3653564744577697.5,
+      "currentHR": 12404914973612732,
       "worker": "omxdefault",
       "provider": "Open Mine",
       "groupId": "OM",
@@ -11,6 +11,18 @@
       "accountName": "Cyberian Mine",
       "anomalyType": "level_drop",
       "detectedAt": "2026-12-18T08:01:12.099Z"
+    },
+    "w.everminer.k2lx132x11x29": {
+      "type": "worker_anomaly",
+      "baselineHR": 265399999999999.97,
+      "currentHR": 0,
+      "worker": "k2lx132x11x29",
+      "provider": "Minto",
+      "groupId": "R3",
+      "account": "everminer",
+      "accountName": "Everminer",
+      "anomalyType": "volatile",
+      "detectedAt": "2026-12-18T09:01:12.390Z"
     }
   },
   "everminer.U3": "2026-07-28T21:00:59.294Z",
@@ -635,7 +647,7 @@
   "w.everminer.k2lx132x10x40": "2026-12-17T02:01:17.697Z",
   "w.everminer.k2lx132x10x43": "2026-12-17T02:01:17.697Z",
   "w.everminer.k2lx132x10x45": "2026-12-17T02:01:17.697Z",
-  "w.everminer.k2lx132x11x29": "2026-12-17T02:01:17.697Z",
+  "w.everminer.k2lx132x11x29": "2026-12-18T09:01:12.390Z",
   "w.everminer.k2lx132x12x35": "2026-12-17T02:01:17.697Z",
   "w.everminer.k2lx132x12x41": "2026-12-17T02:01:17.697Z",
   "w.everminer.k2lx132x12x47": "2026-12-17T02:01:17.697Z",

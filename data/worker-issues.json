@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T12:01:14.562Z",
+  "last_updated": "2026-12-18T13:01:10.776Z",
   "issues": {
     "cmine.omxdefault": {
       "account": "cmine",
@@ -8,24 +8,11 @@
       "group_id": "OM",
       "provider": "Open Mine",
       "type": "level_drop",
-      "current_avg_ths": 9505.5,
-      "baseline_avg_ths": 20341,
+      "current_avg_ths": 9491.7,
+      "baseline_avg_ths": 20325,
       "drop_pct": 53,
       "cv_pct": 56,
       "zero_rate_pct": 0
-    },
-    "everminer.k2lx132x11x29": {
-      "account": "everminer",
-      "account_name": "Everminer",
-      "worker": "k2lx132x11x29",
-      "group_id": "R3",
-      "provider": "Minto",
-      "type": "volatile",
-      "current_avg_ths": 36.5,
-      "baseline_avg_ths": 276.4,
-      "drop_pct": 87,
-      "cv_pct": 224,
-      "zero_rate_pct": 83
     }
   }
 }

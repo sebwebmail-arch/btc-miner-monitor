@@ -1,29 +1,6 @@
 {
-  "last_updated": "2026-12-20T05:01:13.215Z",
+  "last_updated": "2026-12-21T05:01:15.080Z",
   "snapshots": [
-    {
-      "ts": "2026-11-16T05:01:02.502Z",
-      "by_account": {
-        "cmine": {
-          "name": "Cyberian Mine",
-          "total": 165,
-          "online": 165,
-          "offline": 0,
-          "dead": 0
-        },
-        "everminer": {
-          "name": "Everminer",
-          "total": 1,
-          "online": 1,
-          "offline": 0,
-          "dead": 0
-        }
-      },
-      "offline": 0,
-      "dead_recent": 0,
-      "dead_mid": 0,
-      "dead_old": 0
-    },
     {
       "ts": "2026-11-17T05:01:05.303Z",
       "by_account": {
@@ -790,6 +767,29 @@
           "name": "Cyberian Mine",
           "total": 3,
           "online": 3,
+          "offline": 0,
+          "dead": 0
+        },
+        "everminer": {
+          "name": "Everminer",
+          "total": 58,
+          "online": 58,
+          "offline": 0,
+          "dead": 0
+        }
+      },
+      "offline": 0,
+      "dead_recent": 0,
+      "dead_mid": 0,
+      "dead_old": 0
+    },
+    {
+      "ts": "2026-12-21T05:01:15.080Z",
+      "by_account": {
+        "cmine": {
+          "name": "Cyberian Mine",
+          "total": 4,
+          "online": 4,
           "offline": 0,
           "dead": 0
         },

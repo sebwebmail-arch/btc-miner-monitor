@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T14:01:14.834Z",
+  "last_updated": "2026-12-23T15:01:18.058Z",
   "issues": {
     "cmine.omxdefault": {
       "account": "cmine",
@@ -8,11 +8,24 @@
       "group_id": "OM",
       "provider": "Open Mine",
       "type": "level_drop",
-      "current_avg_ths": 11225.2,
+      "current_avg_ths": 11127.6,
       "baseline_avg_ths": 18928.5,
       "drop_pct": 41,
-      "cv_pct": 4,
+      "cv_pct": 5,
       "zero_rate_pct": 0
+    },
+    "cmine.openfallback": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "worker": "openfallback",
+      "group_id": "OM",
+      "provider": "Open Mine",
+      "type": "volatile",
+      "current_avg_ths": 85.6,
+      "baseline_avg_ths": 122.8,
+      "drop_pct": 30,
+      "cv_pct": 65,
+      "zero_rate_pct": 17
     }
   }
 }

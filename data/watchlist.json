@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T00:01:23.885Z",
+  "last_updated": "2026-12-24T01:01:14.535Z",
   "entries": [
     {
       "key": "w.cmine.omxdefault",
@@ -11,10 +11,10 @@
       "worker": "omxdefault",
       "anomaly_type": "level_drop",
       "baseline_hr": 20357600000000000,
-      "current_hr": 9820349187460664,
-      "drop_pct": 52,
+      "current_hr": 9647711201744796,
+      "drop_pct": 53,
       "detected_at": "2026-12-18T08:01:12.099Z",
-      "duration_h": 136
+      "duration_h": 137
     },
     {
       "key": "w.everminer.k2lx132x11x29",
@@ -29,22 +29,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-18T09:01:12.390Z",
-      "duration_h": 135
-    },
-    {
-      "key": "w.cmine.openfallback",
-      "type": "worker_anomaly",
-      "provider": "Open Mine",
-      "group_id": "OM",
-      "account": "cmine",
-      "account_name": "Cyberian Mine",
-      "worker": "openfallback",
-      "anomaly_type": "volatile",
-      "baseline_hr": 122800000000000,
-      "current_hr": 58572206091213.94,
-      "drop_pct": 52,
-      "detected_at": "2026-12-23T15:01:18.058Z",
-      "duration_h": 9
+      "duration_h": 136
     }
   ]
 }

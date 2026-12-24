@@ -3,7 +3,7 @@
     "w.cmine.omxdefault": {
       "type": "worker_anomaly",
       "baselineHR": 20357600000000000,
-      "currentHR": 9820349187460664,
+      "currentHR": 9647711201744796,
       "worker": "omxdefault",
       "provider": "Open Mine",
       "groupId": "OM",
@@ -23,18 +23,6 @@
       "accountName": "Everminer",
       "anomalyType": "volatile",
       "detectedAt": "2026-12-18T09:01:12.390Z"
-    },
-    "w.cmine.openfallback": {
-      "type": "worker_anomaly",
-      "baselineHR": 122800000000000,
-      "currentHR": 58572206091213.94,
-      "worker": "openfallback",
-      "provider": "Open Mine",
-      "groupId": "OM",
-      "account": "cmine",
-      "accountName": "Cyberian Mine",
-      "anomalyType": "volatile",
-      "detectedAt": "2026-12-23T15:01:18.058Z"
     }
   },
   "everminer.U3": "2026-07-28T21:00:59.294Z",

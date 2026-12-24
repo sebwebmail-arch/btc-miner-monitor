@@ -1,4 +1,18 @@
 {
-  "last_updated": "2026-12-24T06:01:30.996Z",
-  "issues": {}
+  "last_updated": "2026-12-24T07:01:13.024Z",
+  "issues": {
+    "cmine.omxdefault": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "worker": "omxdefault",
+      "group_id": "OM",
+      "provider": "Open Mine",
+      "type": "level_drop",
+      "current_avg_ths": 10962,
+      "baseline_avg_ths": 18474,
+      "drop_pct": 41,
+      "cv_pct": 13,
+      "zero_rate_pct": 0
+    }
+  }
 }

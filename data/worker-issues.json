@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24T21:01:26.106Z",
+  "last_updated": "2026-12-24T22:01:25.847Z",
   "issues": {
     "cmine.openfallback": {
       "account": "cmine",
@@ -7,12 +7,12 @@
       "worker": "openfallback",
       "group_id": "OM",
       "provider": "Open Mine",
-      "type": "volatile",
-      "current_avg_ths": 41.8,
-      "baseline_avg_ths": 138.1,
-      "drop_pct": 70,
-      "cv_pct": 126,
-      "zero_rate_pct": 50
+      "type": "level_drop",
+      "current_avg_ths": 60.8,
+      "baseline_avg_ths": 137.9,
+      "drop_pct": 56,
+      "cv_pct": 90,
+      "zero_rate_pct": 33
     }
   }
 }

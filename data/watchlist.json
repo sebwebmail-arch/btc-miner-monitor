@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T14:01:13.786Z",
+  "last_updated": "2026-12-26T15:01:12.675Z",
   "entries": [
     {
       "key": "w.cmine.omxdefault",
@@ -11,10 +11,10 @@
       "worker": "omxdefault",
       "anomaly_type": "level_drop",
       "baseline_hr": 20357600000000000,
-      "current_hr": 10630997120387354,
-      "drop_pct": 48,
+      "current_hr": 9810341188288730,
+      "drop_pct": 52,
       "detected_at": "2026-12-18T08:01:12.099Z",
-      "duration_h": 198
+      "duration_h": 199
     },
     {
       "key": "w.everminer.k2lx132x11x29",
@@ -29,7 +29,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-18T09:01:12.390Z",
-      "duration_h": 197
+      "duration_h": 198
     }
   ]
 }

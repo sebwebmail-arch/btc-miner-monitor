@@ -1,4 +1,18 @@
 {
-  "last_updated": "2026-12-29T21:01:17.399Z",
-  "issues": {}
+  "last_updated": "2026-12-29T22:01:28.782Z",
+  "issues": {
+    "cmine.openfallback": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "worker": "openfallback",
+      "group_id": "OM",
+      "provider": "Open Mine",
+      "type": "volatile",
+      "current_avg_ths": 7.8,
+      "baseline_avg_ths": 143.1,
+      "drop_pct": 95,
+      "cv_pct": 122,
+      "zero_rate_pct": 67
+    }
+  }
 }

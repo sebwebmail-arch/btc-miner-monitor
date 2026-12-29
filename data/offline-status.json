@@ -1,13 +1,6 @@
 {
-  "last_updated": "2026-12-29T06:01:20.464Z",
+  "last_updated": "2026-12-29T07:01:14.119Z",
   "offline": {
-    "cmine.openfallback": {
-      "account": "cmine",
-      "account_name": "Cyberian Mine",
-      "name": "openfallback",
-      "group_id": "OM",
-      "provider": "Open Mine"
-    },
     "cmine.s21xphyd0001": {
       "account": "cmine",
       "account_name": "Cyberian Mine",
@@ -2178,17 +2171,17 @@
       "category": "dead_mid",
       "last_share": "2026-11-30T00:01:02.074Z"
     },
-    "everminer.k2lx131x5x44": {
-      "account": "everminer",
-      "account_name": "Everminer",
-      "name": "k2lx131x5x44",
-      "group_id": "R3",
-      "provider": "Minto"
-    },
     "everminer.k2lx": {
       "account": "everminer",
       "account_name": "Everminer",
       "name": "k2lx",
+      "group_id": "R3",
+      "provider": "Minto"
+    },
+    "everminer.k2lx131x5x44": {
+      "account": "everminer",
+      "account_name": "Everminer",
+      "name": "k2lx131x5x44",
       "group_id": "R3",
       "provider": "Minto"
     },

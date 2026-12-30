@@ -1,6 +1,13 @@
 {
-  "last_updated": "2026-12-30T14:01:17.533Z",
+  "last_updated": "2026-12-30T15:01:18.656Z",
   "offline": {
+    "cmine.k2lx": {
+      "account": "cmine",
+      "account_name": "Cyberian Mine",
+      "name": "k2lx",
+      "group_id": "R3",
+      "provider": "Minto"
+    },
     "cmine.s21xphyd0001": {
       "account": "cmine",
       "account_name": "Cyberian Mine",
@@ -2378,7 +2385,7 @@
       "group_id": "R3",
       "provider": "Minto",
       "dead": true,
-      "category": "offline",
+      "category": "dead_recent",
       "last_share": "2026-12-29T15:01:21.137Z"
     },
     "everminer.k2lx132x12x46": {
@@ -2388,7 +2395,7 @@
       "group_id": "R3",
       "provider": "Minto",
       "dead": true,
-      "category": "offline",
+      "category": "dead_recent",
       "last_share": "2026-12-29T15:01:21.137Z"
     },
     "everminer.k2lx": {
@@ -2398,7 +2405,7 @@
       "group_id": "R3",
       "provider": "Minto",
       "dead": true,
-      "category": "offline",
+      "category": "dead_recent",
       "last_share": "2026-12-29T15:01:21.137Z"
     }
   }

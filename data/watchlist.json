@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T12:01:20.156Z",
+  "last_updated": "2026-12-31T13:01:23.550Z",
   "entries": [
     {
       "key": "w.cmine.omxdefault",
@@ -11,10 +11,10 @@
       "worker": "omxdefault",
       "anomaly_type": "level_drop",
       "baseline_hr": 20357600000000000,
-      "current_hr": 11409119056005256,
-      "drop_pct": 44,
+      "current_hr": 11003795089541912,
+      "drop_pct": 46,
       "detected_at": "2026-12-18T08:01:12.099Z",
-      "duration_h": 316
+      "duration_h": 317
     },
     {
       "key": "w.everminer.k2lx132x11x29",
@@ -29,7 +29,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-18T09:01:12.390Z",
-      "duration_h": 315
+      "duration_h": 316
     },
     {
       "key": "w.everminer.k2lx131x5x44",
@@ -44,7 +44,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-28T04:01:12.719Z",
-      "duration_h": 80
+      "duration_h": 81
     },
     {
       "key": "w.everminer.k2lx132x12x46",
@@ -59,7 +59,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-28T04:01:12.719Z",
-      "duration_h": 80
+      "duration_h": 81
     },
     {
       "key": "w.cmine.openfallback",
@@ -71,10 +71,25 @@
       "worker": "openfallback",
       "anomaly_type": "level_drop",
       "baseline_hr": 143100000000000,
-      "current_hr": 10242561652526.648,
-      "drop_pct": 93,
+      "current_hr": 312749974122.9511,
+      "drop_pct": 100,
       "detected_at": "2026-12-29T13:01:19.447Z",
-      "duration_h": 47
+      "duration_h": 48
+    },
+    {
+      "key": "w.everminer.k2lx132x12x5",
+      "type": "worker_anomaly",
+      "provider": "Minto",
+      "group_id": "R3",
+      "account": "everminer",
+      "account_name": "Everminer",
+      "worker": "k2lx132x12x5",
+      "anomaly_type": "volatile",
+      "baseline_hr": 278000000000000,
+      "current_hr": 0,
+      "drop_pct": 100,
+      "detected_at": "2026-12-31T13:01:23.550Z",
+      "duration_h": 0
     }
   ]
 }

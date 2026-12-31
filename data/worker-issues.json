@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T16:01:19.526Z",
+  "last_updated": "2026-12-31T17:01:21.215Z",
   "issues": {
     "cmine.openfallback": {
       "account": "cmine",
@@ -7,25 +7,12 @@
       "worker": "openfallback",
       "group_id": "OM",
       "provider": "Open Mine",
-      "type": "volatile",
-      "current_avg_ths": 6.8,
+      "type": "level_drop",
+      "current_avg_ths": 8.4,
       "baseline_avg_ths": 142.7,
-      "drop_pct": 95,
-      "cv_pct": 112,
-      "zero_rate_pct": 50
-    },
-    "everminer.k2lx132x12x5": {
-      "account": "everminer",
-      "account_name": "Everminer",
-      "worker": "k2lx132x12x5",
-      "group_id": "R3",
-      "provider": "Minto",
-      "type": "volatile",
-      "current_avg_ths": 34.4,
-      "baseline_avg_ths": 274.7,
-      "drop_pct": 87,
-      "cv_pct": 224,
-      "zero_rate_pct": 83
+      "drop_pct": 94,
+      "cv_pct": 83,
+      "zero_rate_pct": 33
     }
   }
 }

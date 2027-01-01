@@ -1,17 +1,5 @@
 {
   "watchlist": {
-    "w.cmine.omxdefault": {
-      "type": "worker_anomaly",
-      "baselineHR": 20357600000000000,
-      "currentHR": 9925433178765976,
-      "worker": "omxdefault",
-      "provider": "Open Mine",
-      "groupId": "OM",
-      "account": "cmine",
-      "accountName": "Cyberian Mine",
-      "anomalyType": "level_drop",
-      "detectedAt": "2026-12-18T08:01:12.099Z"
-    },
     "w.everminer.k2lx132x11x29": {
       "type": "worker_anomaly",
       "baselineHR": 265399999999999.97,

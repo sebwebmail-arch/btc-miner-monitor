@@ -1,17 +1,5 @@
 {
   "watchlist": {
-    "w.everminer.k2lx132x11x29": {
-      "type": "worker_anomaly",
-      "baselineHR": 265399999999999.97,
-      "currentHR": 0,
-      "worker": "k2lx132x11x29",
-      "provider": "Minto",
-      "groupId": "R3",
-      "account": "everminer",
-      "accountName": "Everminer",
-      "anomalyType": "volatile",
-      "detectedAt": "2026-12-18T09:01:12.390Z"
-    },
     "w.everminer.k2lx131x5x44": {
       "type": "worker_anomaly",
       "baselineHR": 260399999999999.97,

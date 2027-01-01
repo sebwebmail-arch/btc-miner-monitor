@@ -1,21 +1,6 @@
 {
-  "last_updated": "2027-01-01T08:01:12.885Z",
+  "last_updated": "2027-01-01T09:01:16.860Z",
   "entries": [
-    {
-      "key": "w.everminer.k2lx132x11x29",
-      "type": "worker_anomaly",
-      "provider": "Minto",
-      "group_id": "R3",
-      "account": "everminer",
-      "account_name": "Everminer",
-      "worker": "k2lx132x11x29",
-      "anomaly_type": "volatile",
-      "baseline_hr": 265399999999999.97,
-      "current_hr": 0,
-      "drop_pct": 100,
-      "detected_at": "2026-12-18T09:01:12.390Z",
-      "duration_h": 335
-    },
     {
       "key": "w.everminer.k2lx131x5x44",
       "type": "worker_anomaly",
@@ -29,7 +14,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-28T04:01:12.719Z",
-      "duration_h": 100
+      "duration_h": 101
     },
     {
       "key": "w.everminer.k2lx132x12x46",
@@ -44,7 +29,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-28T04:01:12.719Z",
-      "duration_h": 100
+      "duration_h": 101
     },
     {
       "key": "w.everminer.k2lx132x12x5",
@@ -59,7 +44,7 @@
       "current_hr": 0,
       "drop_pct": 100,
       "detected_at": "2026-12-31T13:01:23.550Z",
-      "duration_h": 19
+      "duration_h": 20
     }
   ]
 }
